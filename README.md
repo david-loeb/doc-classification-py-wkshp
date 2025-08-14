@@ -1,0 +1,3 @@
+# Workshop: Document Classification with Python
+
+This repo contains materials from a demonstration workshop on performing document classification with Python. The demonstration was for my master's student research team in the spring of 2024 while we worked on a school board meeting minutes classification project. The text_dataset_creation.ipynb notebook demonstrates how to extract text from PDFs and save them in a tabular dataset. The classification.ipynb notebook shows how to use that text dataset to perform document classification with a supervised learning approach. Note that the data is not included in the repo so the code will not run, but the code and explanations still demonstrate the general workflow and syntax.
